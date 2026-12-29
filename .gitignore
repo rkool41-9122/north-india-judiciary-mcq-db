@@ -1,0 +1,7 @@
+raw/
+data/all_questions.json
+data/all_questions.jsonl
+judiciary_db_json.tar.gz
+__pycache__/
+*.pyc
+.DS_Store

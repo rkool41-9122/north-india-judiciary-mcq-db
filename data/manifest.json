@@ -1,0 +1,301 @@
+{
+  "database_name": "North Indian Hindi-Speaking States Judiciary Question Bank",
+  "version": "1.0.0",
+  "total_questions": 37902,
+  "total_subjects": 10,
+  "min_target_per_subject": 1500,
+  "all_subjects_meet_target": true,
+  "states_covered": [
+    "UP",
+    "BR",
+    "MP",
+    "RJ",
+    "DL",
+    "HR",
+    "JH",
+    "UK",
+    "CG",
+    "HP"
+  ],
+  "exam_tags": [
+    "UP_PCS_J",
+    "BJS",
+    "MPCJ",
+    "RJS",
+    "DJS",
+    "HJS",
+    "JJS",
+    "UK_PCS_J",
+    "CG_PCS_J",
+    "HPJS"
+  ],
+  "total_pyq": 0,
+  "total_practice": 37902,
+  "sources": [
+    "GSMS-B Indian Bare Acts JSON (Apache-2.0)",
+    "GSMS-B Constitution of India JSON 2026 Edition (CC BY 4.0)",
+    "GSMS-B IPC-BNS / CrPC-BNSS / IEA-BSA Section Mapping (Apache-2.0)",
+    "GSMS-B Indian-Legal-QA-BNS-BNSS-BSA (Apache-2.0)",
+    "civictech-India/Indian-Law-Penal-Code-Json — CPC 1908 (MIT)"
+  ],
+  "pending_gated_pyq_sources": [
+    "bharatgenai/BhashaBench-Legal (CC BY 4.0) — 17,047 EN + 7,318 HI exam MCQs (requires HF_TOKEN)",
+    "adalat-ai/indian-legal-exam-benchmark (MIT) — 2,250 DJS/DHJS PYQs (requires HF_TOKEN)"
+  ],
+  "subjects": {
+    "constitution": {
+      "name_en": "Constitution of India",
+      "name_hi": "भारत का संविधान",
+      "file": "subjects/constitution.json",
+      "count": 2338,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2338,
+      "question_types": {
+        "article_to_title": 505,
+        "cloze_authority": 330,
+        "cloze_period_or_amount": 122,
+        "definition_clause": 41,
+        "part_identification": 505,
+        "provision_recognition": 353,
+        "schedule_identification": 24,
+        "title_to_article": 458
+      },
+      "difficulty_distribution": {
+        "easy": 529,
+        "medium": 1334,
+        "hard": 475
+      }
+    },
+    "ipc_bns": {
+      "name_en": "IPC 1860 & BNS 2023 (Criminal Law)",
+      "name_hi": "भारतीय दंड संहिता 1860 एवं भारतीय न्याय संहिता 2023",
+      "file": "subjects/ipc_bns.json",
+      "count": 8061,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 8061,
+      "question_types": {
+        "chapter_identification": 910,
+        "cloze_authority": 38,
+        "cloze_period_or_amount": 906,
+        "definition_clause": 25,
+        "legal_qa_recall": 2124,
+        "mapping_status": 566,
+        "new_to_old_mapping": 386,
+        "old_to_new_mapping": 547,
+        "provision_recognition": 775,
+        "section_to_title": 910,
+        "title_to_section": 874
+      },
+      "difficulty_distribution": {
+        "medium": 2780,
+        "hard": 4371,
+        "easy": 910
+      }
+    },
+    "crpc_bnss": {
+      "name_en": "CrPC 1973 & BNSS 2023 (Criminal Procedure)",
+      "name_hi": "दंड प्रक्रिया संहिता 1973 एवं भारतीय नागरिक सुरक्षा संहिता 2023",
+      "file": "subjects/crpc_bnss.json",
+      "count": 9541,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 9541,
+      "question_types": {
+        "chapter_identification": 1065,
+        "cloze_authority": 716,
+        "cloze_period_or_amount": 295,
+        "definition_clause": 55,
+        "legal_qa_recall": 2966,
+        "mapping_status": 539,
+        "new_to_old_mapping": 522,
+        "old_to_new_mapping": 524,
+        "provision_recognition": 762,
+        "section_to_title": 1065,
+        "title_to_section": 1032
+      },
+      "difficulty_distribution": {
+        "medium": 3914,
+        "hard": 4562,
+        "easy": 1065
+      }
+    },
+    "iea_bsa": {
+      "name_en": "Indian Evidence Act 1872 & BSA 2023",
+      "name_hi": "भारतीय साक्ष्य अधिनियम 1872 एवं भारतीय साक्ष्य अधिनियम 2023",
+      "file": "subjects/iea_bsa.json",
+      "count": 2962,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2962,
+      "question_types": {
+        "chapter_identification": 354,
+        "cloze_authority": 32,
+        "cloze_period_or_amount": 24,
+        "legal_qa_recall": 1018,
+        "mapping_status": 190,
+        "new_to_old_mapping": 168,
+        "old_to_new_mapping": 179,
+        "provision_recognition": 289,
+        "section_to_title": 354,
+        "title_to_section": 354
+      },
+      "difficulty_distribution": {
+        "medium": 1087,
+        "hard": 1521,
+        "easy": 354
+      }
+    },
+    "cpc_civil_procedure": {
+      "name_en": "Civil Procedure, Limitation & Specific Relief",
+      "name_hi": "सिविल प्रक्रिया संहिता, परिसीमा एवं विनिर्दिष्ट अनुतोष",
+      "file": "subjects/cpc_civil_procedure.json",
+      "count": 1841,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 1841,
+      "question_types": {
+        "act_identification": 317,
+        "chapter_identification": 151,
+        "cloze_authority": 151,
+        "cloze_period_or_amount": 75,
+        "definition_clause": 63,
+        "enactment_year": 7,
+        "provision_recognition": 363,
+        "section_to_title": 363,
+        "title_to_section": 351
+      },
+      "difficulty_distribution": {
+        "easy": 687,
+        "medium": 716,
+        "hard": 438
+      }
+    },
+    "contract_commercial": {
+      "name_en": "Contract, Sale of Goods, Partnership & NIA",
+      "name_hi": "संविदा, माल विक्रय, साझेदारी एवं परक्राम्य लिखत अधिनियम",
+      "file": "subjects/contract_commercial.json",
+      "count": 2460,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2460,
+      "question_types": {
+        "act_identification": 458,
+        "chapter_identification": 485,
+        "cloze_authority": 24,
+        "cloze_period_or_amount": 94,
+        "definition_clause": 13,
+        "enactment_year": 4,
+        "provision_recognition": 417,
+        "section_to_title": 485,
+        "title_to_section": 480
+      },
+      "difficulty_distribution": {
+        "easy": 947,
+        "medium": 1002,
+        "hard": 511
+      }
+    },
+    "property_transfer": {
+      "name_en": "Property Transfer, Registration, Easements & Stamp",
+      "name_hi": "संपत्ति अंतरण, रजिस्ट्रीकरण, सुखाचार एवं स्टांप विधि",
+      "file": "subjects/property_transfer.json",
+      "count": 2034,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2034,
+      "question_types": {
+        "act_identification": 366,
+        "chapter_identification": 389,
+        "cloze_authority": 128,
+        "cloze_period_or_amount": 136,
+        "definition_clause": 9,
+        "enactment_year": 4,
+        "provision_recognition": 233,
+        "section_to_title": 389,
+        "title_to_section": 380
+      },
+      "difficulty_distribution": {
+        "easy": 759,
+        "medium": 906,
+        "hard": 369
+      }
+    },
+    "family_personal_law": {
+      "name_en": "Family & Personal Laws (Hindu, Muslim & Succession)",
+      "name_hi": "पारिवारिक एवं व्यक्तिगत विधियां (हिंदू, मुस्लिम एवं उत्तराधिकार)",
+      "file": "subjects/family_personal_law.json",
+      "count": 3382,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 3382,
+      "question_types": {
+        "act_identification": 577,
+        "chapter_identification": 586,
+        "cloze_authority": 160,
+        "cloze_period_or_amount": 209,
+        "definition_clause": 33,
+        "enactment_year": 10,
+        "provision_recognition": 518,
+        "section_to_title": 650,
+        "title_to_section": 639
+      },
+      "difficulty_distribution": {
+        "easy": 1237,
+        "medium": 1418,
+        "hard": 727
+      }
+    },
+    "minor_criminal_acts": {
+      "name_en": "Minor Criminal & Special Protection Acts",
+      "name_hi": "लघु आपराधिक एवं विशेष संरक्षण अधिनियम",
+      "file": "subjects/minor_criminal_acts.json",
+      "count": 2724,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2724,
+      "question_types": {
+        "act_identification": 386,
+        "chapter_identification": 429,
+        "cloze_authority": 236,
+        "cloze_period_or_amount": 333,
+        "definition_clause": 102,
+        "enactment_year": 9,
+        "provision_recognition": 310,
+        "section_to_title": 464,
+        "title_to_section": 455
+      },
+      "difficulty_distribution": {
+        "easy": 859,
+        "medium": 1222,
+        "hard": 643
+      }
+    },
+    "adr_allied_laws": {
+      "name_en": "ADR, Consumer, IT, Advocates, Human Rights & RTI",
+      "name_hi": "माध्यस्थम, उपभोक्ता, आईटी, अधिवक्ता, मानवाधिकार एवं आरटीआई",
+      "file": "subjects/adr_allied_laws.json",
+      "count": 2559,
+      "meets_1500_target": true,
+      "pyq_count": 0,
+      "practice_count": 2559,
+      "question_types": {
+        "act_identification": 381,
+        "chapter_identification": 467,
+        "cloze_authority": 242,
+        "cloze_period_or_amount": 186,
+        "definition_clause": 87,
+        "enactment_year": 6,
+        "provision_recognition": 277,
+        "section_to_title": 467,
+        "title_to_section": 446
+      },
+      "difficulty_distribution": {
+        "easy": 854,
+        "medium": 1242,
+        "hard": 463
+      }
+    }
+  }
+}
